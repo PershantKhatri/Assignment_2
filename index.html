@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Budget App</title>
+ 
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+
+  <div class="container">
+    
+    
+    <div class="top-section">
+     
+      <div class="card">
+        <h3>Budget</h3>
+        <div class="input-group">
+          <input type="number" id="budget-input" placeholder="Enter Total Amount">
+        </div>
+        <button class="btn" onclick="setBudget()">Set Budget</button>
+      </div>
+
+      
+      <div class="card">
+        <h3>Expenses</h3>
+        <div class="input-group">
+          <input type="text" id="expense-title-input" placeholder="Enter Title of Product">
+          <input type="number" id="expense-cost-input" placeholder="Enter Cost of Product">
+        </div>
+        <button class="btn" onclick="addExpense()">Check Amount</button>
+      </div>
+    </div>
+
+    
+    <div class="summary-bar">
+      <div class="summary-item">
+        <h4>Total Budget</h4>
+        <p id="total-budget-val">0</p>
+      </div>
+      <div class="summary-item">
+        <h4>Expenses</h4>
+        <p id="total-expenses-val">0</p>
+      </div>
+      <div class="summary-item">
+        <h4>Balance</h4>
+        <p id="total-balance-val">0</p>
+      </div>
+    </div>
+
+ 
+    <div class="expense-list-card">
+      <h3>Expense List</h3>
+      <div id="expense-list">
+        
+        
+        <div class="expense-item" id="item-1" style="display: none;">
+          <div class="expense-info">
+            <div class="border-line"></div>
+            <span id="title-1"></span>
+          </div>
+          <span id="cost-1"></span>
+          <div>
+            <i class="fa-regular fa-pen-to-square action-icon" onclick="editExpense(1)"></i>
+            <i class="fa-regular fa-trash-can action-icon" onclick="deleteExpense(1)"></i>
+          </div>
+        </div>
+
+        
+        <div class="expense-item" id="item-2" style="display: none;">
+          <div class="expense-info">
+            <div class="border-line"></div>
+            <span id="title-2"></span>
+          </div>
+          <span id="cost-2"></span>
+          <div>
+            <i class="fa-regular fa-pen-to-square action-icon" onclick="editExpense(2)"></i>
+            <i class="fa-regular fa-trash-can action-icon" onclick="deleteExpense(2)"></i>
+          </div>
+        </div>
+
+        
+        <div class="expense-item" id="item-3" style="display: none;">
+          <div class="expense-info">
+            <div class="border-line"></div>
+            <span id="title-3"></span>
+          </div>
+          <span id="cost-3"></span>
+          <div>
+            <i class="fa-regular fa-pen-to-square action-icon" onclick="editExpense(3)"></i>
+            <i class="fa-regular fa-trash-can action-icon" onclick="deleteExpense(3)"></i>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
